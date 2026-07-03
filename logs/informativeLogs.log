@@ -1,0 +1,1151 @@
+20:08:50.382 INFO  AUTOMATION - before-All
+20:08:50.586 INFO  AUTOMATION - before Verificar la longitud de la lista
+20:08:51.712 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+20:08:51.717 INFO  AUTOMATION - afterAll
+18:17:51.368 INFO  AUTOMATION - before-All
+18:17:51.530 INFO  AUTOMATION - before Verificar el primer elemento
+18:17:52.540 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:17:52.559 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:17:52.690 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:17:52.705 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:17:52.802 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:17:52.820 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:17:52.921 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:17:52.944 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:17:53.068 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:17:53.088 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:17:53.161 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:17:53.172 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:17:53.248 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:17:53.251 INFO  AUTOMATION - afterAll
+18:17:53.689 INFO  AUTOMATION - before-All
+18:17:53.703 INFO  AUTOMATION - before Verificar el primer elemento
+18:17:53.782 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:17:53.794 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:17:53.870 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:17:53.877 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:17:53.935 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:17:53.953 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:17:54.036 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:17:54.056 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:17:54.114 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:17:54.125 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:17:54.190 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:17:54.197 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:17:54.257 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:17:54.262 INFO  AUTOMATION - afterAll
+18:18:45.557 INFO  AUTOMATION - before-All
+18:18:45.727 INFO  AUTOMATION - before Verificar el primer elemento
+18:18:46.597 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:18:46.626 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:18:46.769 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:18:46.793 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:18:46.896 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:18:46.915 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:18:47.009 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:18:47.020 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:18:47.137 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:18:47.153 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:18:47.228 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:18:47.240 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:18:47.331 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:18:47.335 INFO  AUTOMATION - afterAll
+18:18:47.774 INFO  AUTOMATION - before-All
+18:18:47.787 INFO  AUTOMATION - before Verificar el primer elemento
+18:18:47.870 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:18:47.887 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:18:47.953 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:18:47.965 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:18:48.035 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:18:48.044 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:18:48.106 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:18:48.126 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:18:48.202 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:18:48.217 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:18:48.275 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:18:48.285 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:18:48.338 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:18:48.343 INFO  AUTOMATION - afterAll
+18:23:11.114 INFO  AUTOMATION - before-All
+18:23:11.355 INFO  AUTOMATION - before Verificar el primer elemento
+18:23:12.360 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:23:12.383 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:23:12.507 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:23:12.523 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:23:12.611 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:23:12.629 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:23:12.724 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:23:12.738 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:23:12.854 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:23:12.873 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:23:12.951 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:23:12.966 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:23:13.076 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:23:13.083 INFO  AUTOMATION - afterAll
+18:23:13.628 INFO  AUTOMATION - before-All
+18:23:13.641 INFO  AUTOMATION - before Verificar el primer elemento
+18:23:13.708 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:23:13.773 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:23:13.948 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:23:13.962 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:23:14.029 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:23:14.040 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:23:14.108 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:23:14.120 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:23:14.195 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:23:14.207 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:23:14.281 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:23:14.289 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:23:14.346 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:23:14.349 INFO  AUTOMATION - afterAll
+18:31:41.885 INFO  AUTOMATION - before-All
+18:31:42.256 INFO  AUTOMATION - before suma positiva
+18:31:42.277 INFO  AUTOMATION - after suma positiva, estatud: UNDEFINED
+18:31:42.332 INFO  AUTOMATION - before Producto positivo
+18:31:42.337 INFO  AUTOMATION - after Producto positivo, estatud: UNDEFINED
+18:31:42.362 INFO  AUTOMATION - before raiz cuadrada positiva
+18:31:42.367 INFO  AUTOMATION - after raiz cuadrada positiva, estatud: UNDEFINED
+18:31:42.403 INFO  AUTOMATION - before Generar una factura con IVA
+18:31:42.413 INFO  AUTOMATION - after Generar una factura con IVA, estatud: UNDEFINED
+18:31:42.437 INFO  AUTOMATION - before Generar una factura sin IVA
+18:31:42.447 INFO  AUTOMATION - after Generar una factura sin IVA, estatud: UNDEFINED
+18:31:42.479 INFO  AUTOMATION - before No generar una factura
+18:31:42.484 INFO  AUTOMATION - after No generar una factura, estatud: UNDEFINED
+18:31:42.502 INFO  AUTOMATION - before No permitir generar una factura con cantidad cero
+18:31:42.509 INFO  AUTOMATION - after No permitir generar una factura con cantidad cero, estatud: UNDEFINED
+18:31:42.547 INFO  AUTOMATION - before Verificar el primer elemento
+18:31:43.506 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:31:43.533 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:31:43.671 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:31:43.681 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:31:43.782 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:31:43.797 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:31:43.906 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:31:43.920 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:31:44.013 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:31:44.028 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:31:44.112 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:31:44.129 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:31:44.212 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:31:44.218 INFO  AUTOMATION - afterAll
+18:31:44.309 INFO  AUTOMATION - before-All
+18:31:44.325 INFO  AUTOMATION - before suma positiva
+18:31:44.328 INFO  AUTOMATION - after suma positiva, estatud: UNDEFINED
+18:31:44.349 INFO  AUTOMATION - before Producto positivo
+18:31:44.354 INFO  AUTOMATION - after Producto positivo, estatud: UNDEFINED
+18:31:44.372 INFO  AUTOMATION - before raiz cuadrada positiva
+18:31:44.378 INFO  AUTOMATION - after raiz cuadrada positiva, estatud: UNDEFINED
+18:31:44.418 INFO  AUTOMATION - before Generar una factura con IVA
+18:31:44.424 INFO  AUTOMATION - after Generar una factura con IVA, estatud: UNDEFINED
+18:31:44.437 INFO  AUTOMATION - before Generar una factura sin IVA
+18:31:44.444 INFO  AUTOMATION - after Generar una factura sin IVA, estatud: UNDEFINED
+18:31:44.459 INFO  AUTOMATION - before No generar una factura
+18:31:44.463 INFO  AUTOMATION - after No generar una factura, estatud: UNDEFINED
+18:31:44.477 INFO  AUTOMATION - before No permitir generar una factura con cantidad cero
+18:31:44.482 INFO  AUTOMATION - after No permitir generar una factura con cantidad cero, estatud: UNDEFINED
+18:31:44.500 INFO  AUTOMATION - before Verificar el primer elemento
+18:31:44.594 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:31:44.602 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:31:44.668 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:31:44.680 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:31:44.741 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:31:44.754 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:31:44.851 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:31:44.862 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:31:44.926 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:31:44.933 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:31:44.984 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:31:44.994 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:31:45.064 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:31:45.067 INFO  AUTOMATION - afterAll
+18:34:54.155 INFO  AUTOMATION - before-All
+18:34:54.346 INFO  AUTOMATION - before Verificar el primer elemento
+18:34:55.256 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:34:55.280 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:34:55.412 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:34:55.429 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:34:55.534 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:34:55.555 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:34:55.674 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:34:55.686 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:34:55.796 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:34:55.816 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:34:55.905 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:34:55.919 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:34:55.998 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:34:56.005 INFO  AUTOMATION - afterAll
+18:34:56.086 INFO  AUTOMATION - before-All
+18:34:56.101 INFO  AUTOMATION - before Verificar el primer elemento
+18:34:56.179 INFO  AUTOMATION - after Verificar el primer elemento, estatud: PASSED
+18:34:56.195 INFO  AUTOMATION - before Verificar el ultimo elemento
+18:34:56.253 INFO  AUTOMATION - after Verificar el ultimo elemento, estatud: PASSED
+18:34:56.266 INFO  AUTOMATION - before Verificar la longitud de la lista
+18:34:56.335 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+18:34:56.347 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:34:56.415 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:34:56.434 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:34:56.506 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:34:56.516 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:34:56.569 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:34:56.580 INFO  AUTOMATION - before Verificar 4 primeros registros
+18:34:56.642 INFO  AUTOMATION - after Verificar 4 primeros registros, estatud: PASSED
+18:34:56.644 INFO  AUTOMATION - afterAll
+19:49:02.852 INFO  AUTOMATION - before-All
+19:49:03.071 INFO  AUTOMATION - before Verificar la longitud de la lista
+19:49:04.547 INFO  AUTOMATION - after Verificar la longitud de la lista, estatud: PASSED
+19:49:04.559 INFO  AUTOMATION - afterAll
+19:41:09.467 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:41:18.663 INFO  AUTOMATION - Abriendo la pagina web
+19:41:20.086 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:41:20.111 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: UNDEFINED
+19:41:33.046 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:41:36.556 INFO  AUTOMATION - Abriendo la pagina web
+19:41:37.476 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:41:37.506 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: UNDEFINED
+19:47:43.416 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:47:46.882 INFO  AUTOMATION - Abriendo la pagina web
+19:47:49.985 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:47:49.997 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: UNDEFINED
+21:16:47.124 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+21:16:55.094 INFO  AUTOMATION - Abriendo la pagina web
+21:16:57.681 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+21:16:57.692 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: UNDEFINED
+21:16:58.487 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+21:17:00.831 INFO  AUTOMATION - Abriendo la pagina web 1
+21:17:03.820 INFO  AUTOMATION - Abriendo la pagina web 2
+21:17:09.644 INFO  AUTOMATION - URLs obtenidas
+21:17:09.649 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: UNDEFINED
+17:20:59.128 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+17:21:04.654 INFO  AUTOMATION - Abriendo la pagina web
+17:21:07.588 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+17:21:07.622 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+17:23:30.181 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+17:23:32.955 INFO  AUTOMATION - Abriendo la pagina web
+17:23:35.731 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+17:23:35.774 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+17:23:35.907 INFO  AUTOMATION - Tomando captura
+17:45:08.939 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+17:45:14.530 INFO  AUTOMATION - Abriendo la pagina web
+17:45:17.529 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+17:45:17.543 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: UNDEFINED
+17:46:34.256 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+17:46:37.781 INFO  AUTOMATION - Abriendo la pagina web
+17:46:40.674 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+17:46:40.696 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: UNDEFINED
+17:46:41.247 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+17:46:44.428 INFO  AUTOMATION - Abriendo la pagina web 1
+17:46:45.823 INFO  AUTOMATION - Abriendo la pagina web 2
+17:46:52.044 INFO  AUTOMATION - URLs obtenidas
+17:46:52.046 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: UNDEFINED
+17:46:52.462 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+17:46:54.253 INFO  AUTOMATION - Abriendo la pagina web
+17:46:57.237 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+17:46:57.240 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: UNDEFINED
+17:46:57.660 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+17:46:59.205 INFO  AUTOMATION - Abriendo la pagina web
+17:47:01.999 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+17:47:02.002 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: UNDEFINED
+17:47:02.362 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+17:47:03.809 INFO  AUTOMATION - Abriendo la pagina web 1
+17:47:05.006 INFO  AUTOMATION - Abriendo la pagina web 2
+17:47:10.479 INFO  AUTOMATION - URLs obtenidas
+17:47:10.484 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: UNDEFINED
+17:47:10.929 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+17:47:12.663 INFO  AUTOMATION - Abriendo la pagina web
+17:47:15.946 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+17:47:15.956 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: UNDEFINED
+18:57:47.461 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+18:57:52.803 INFO  AUTOMATION - Abriendo la pagina web
+18:57:56.008 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+18:57:56.064 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+18:57:56.200 INFO  AUTOMATION - Tomando captura
+19:03:00.086 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:03:04.085 INFO  AUTOMATION - Abriendo la pagina web
+19:03:07.259 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:03:07.301 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: FAILED
+19:03:07.425 INFO  AUTOMATION - Tomando captura
+19:03:07.891 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:03:09.707 INFO  AUTOMATION - Abriendo la pagina web
+19:03:11.880 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:03:11.893 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:03:12.036 INFO  AUTOMATION - Tomando captura
+19:03:12.428 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+19:03:14.175 INFO  AUTOMATION - Abriendo la pagina web
+19:03:16.956 INFO  AUTOMATION - Abriendo la pagina web 1
+19:03:19.583 INFO  AUTOMATION - Abriendo la pagina web 2
+19:03:26.470 INFO  AUTOMATION - URLs obtenidas
+19:03:26.475 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: FAILED
+19:03:26.604 INFO  AUTOMATION - Tomando captura
+19:03:27.657 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:03:29.141 INFO  AUTOMATION - Abriendo la pagina web
+19:03:32.109 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:03:32.115 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: FAILED
+19:03:32.321 INFO  AUTOMATION - Tomando captura
+19:03:33.260 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:03:34.677 INFO  AUTOMATION - Abriendo la pagina web
+19:03:37.467 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:03:37.477 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:03:37.601 INFO  AUTOMATION - Tomando captura
+19:03:38.016 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+19:03:39.470 INFO  AUTOMATION - Abriendo la pagina web
+19:03:41.679 INFO  AUTOMATION - Abriendo la pagina web 1
+19:03:42.992 INFO  AUTOMATION - Abriendo la pagina web 2
+19:03:48.396 INFO  AUTOMATION - URLs obtenidas
+19:03:48.400 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: FAILED
+19:03:48.534 INFO  AUTOMATION - Tomando captura
+19:16:22.897 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:16:27.302 INFO  AUTOMATION - Abriendo la pagina web
+19:16:30.425 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:16:30.464 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: FAILED
+19:16:30.593 INFO  AUTOMATION - Tomando captura
+19:16:30.986 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:16:33.678 INFO  AUTOMATION - Abriendo la pagina web
+19:16:36.886 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:16:36.894 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:16:37.226 INFO  AUTOMATION - Tomando captura
+19:16:37.638 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+19:16:39.603 INFO  AUTOMATION - Abriendo la pagina web
+19:16:42.476 INFO  AUTOMATION - Abriendo la pagina web 1
+19:16:43.832 INFO  AUTOMATION - Abriendo la pagina web 2
+19:16:49.467 INFO  AUTOMATION - URLs obtenidas
+19:16:49.481 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: FAILED
+19:16:49.611 INFO  AUTOMATION - Tomando captura
+19:16:50.262 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:16:53.086 INFO  AUTOMATION - Abriendo la pagina web
+19:16:55.948 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:16:55.957 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: FAILED
+19:16:56.072 INFO  AUTOMATION - Tomando captura
+19:16:56.414 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:16:57.792 INFO  AUTOMATION - Abriendo la pagina web
+19:17:00.641 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:17:00.652 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:17:00.762 INFO  AUTOMATION - Tomando captura
+19:17:01.343 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+19:17:02.821 INFO  AUTOMATION - Abriendo la pagina web
+19:17:05.622 INFO  AUTOMATION - Abriendo la pagina web 1
+19:17:06.908 INFO  AUTOMATION - Abriendo la pagina web 2
+19:17:09.804 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: FAILED
+19:18:37.478 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:18:40.110 INFO  AUTOMATION - Abriendo la pagina web
+19:18:42.860 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:18:42.891 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: FAILED
+19:18:43.012 INFO  AUTOMATION - Tomando captura
+19:18:43.432 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:18:44.912 INFO  AUTOMATION - Abriendo la pagina web
+19:18:47.741 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:18:47.748 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:18:47.844 INFO  AUTOMATION - Tomando captura
+19:18:48.336 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:18:49.777 INFO  AUTOMATION - Abriendo la pagina web
+19:18:52.659 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:18:52.663 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: FAILED
+19:18:52.768 INFO  AUTOMATION - Tomando captura
+19:18:53.200 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:18:54.696 INFO  AUTOMATION - Abriendo la pagina web
+19:18:57.464 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:18:57.473 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:18:57.579 INFO  AUTOMATION - Tomando captura
+19:23:10.341 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:23:14.303 INFO  AUTOMATION - Abriendo la pagina web
+19:23:17.223 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:23:17.267 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: FAILED
+19:23:17.384 INFO  AUTOMATION - Tomando captura
+19:23:17.873 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:23:19.485 INFO  AUTOMATION - Abriendo la pagina web
+19:23:22.395 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:23:22.401 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:23:22.530 INFO  AUTOMATION - Tomando captura
+19:23:23.130 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+19:23:24.832 INFO  AUTOMATION - Abriendo la pagina web
+19:23:28.703 INFO  AUTOMATION - Abriendo la pagina web 1
+19:23:30.161 INFO  AUTOMATION - Abriendo la pagina web 2
+19:23:35.999 INFO  AUTOMATION - URLs obtenidas
+19:23:36.009 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: FAILED
+19:23:36.137 INFO  AUTOMATION - Tomando captura
+19:24:21.699 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:24:25.003 INFO  AUTOMATION - Abriendo la pagina web
+19:24:28.023 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:24:28.043 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+19:24:28.632 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:24:30.118 INFO  AUTOMATION - Abriendo la pagina web
+19:24:32.510 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:24:32.544 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:24:32.655 INFO  AUTOMATION - Tomando captura
+19:24:33.097 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+19:24:34.523 INFO  AUTOMATION - Abriendo la pagina web
+19:24:36.712 INFO  AUTOMATION - Abriendo la pagina web 1
+19:24:38.224 INFO  AUTOMATION - Abriendo la pagina web 2
+19:24:43.509 INFO  AUTOMATION - URLs obtenidas
+19:24:43.519 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: PASSED
+19:26:00.380 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:26:03.223 INFO  AUTOMATION - Abriendo la pagina web
+19:26:06.342 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:26:06.379 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+19:26:07.406 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:26:10.120 INFO  AUTOMATION - Abriendo la pagina web
+19:26:12.988 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:26:13.021 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:26:13.145 INFO  AUTOMATION - Tomando captura
+19:26:13.656 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+19:26:15.327 INFO  AUTOMATION - Abriendo la pagina web
+19:26:18.199 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:26:18.203 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+19:26:18.658 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+19:26:20.294 INFO  AUTOMATION - Abriendo la pagina web
+19:26:23.550 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+19:26:23.556 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+19:26:23.736 INFO  AUTOMATION - Tomando captura
+16:22:24.887 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:22:32.531 INFO  AUTOMATION - Abriendo la pagina web
+16:22:35.469 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:22:35.504 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:22:36.091 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:22:38.249 INFO  AUTOMATION - Abriendo la pagina web
+16:22:41.611 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:22:41.647 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:22:41.948 INFO  AUTOMATION - Tomando captura
+16:22:42.079 INFO  AUTOMATION - Adjuntando Page Source
+16:22:42.995 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:22:45.115 INFO  AUTOMATION - Abriendo la pagina web
+16:22:47.809 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:22:47.813 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:22:48.128 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:22:49.690 INFO  AUTOMATION - Abriendo la pagina web
+16:22:52.618 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:22:52.629 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:22:52.730 INFO  AUTOMATION - Tomando captura
+16:22:52.746 INFO  AUTOMATION - Adjuntando Page Source
+16:41:40.674 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:41:44.359 INFO  AUTOMATION - Abriendo la pagina web
+16:41:47.165 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:41:47.191 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:41:47.615 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:41:49.180 INFO  AUTOMATION - Abriendo la pagina web
+16:41:51.878 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:41:51.906 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:41:52.137 INFO  AUTOMATION - Tomando captura
+16:41:52.161 INFO  AUTOMATION - Page Source guardado en: target/pageSource_Verificar_la_url_fallida.html
+16:41:52.602 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:41:54.298 INFO  AUTOMATION - Abriendo la pagina web
+16:41:57.638 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:41:57.640 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:41:58.012 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:41:59.431 INFO  AUTOMATION - Abriendo la pagina web
+16:42:02.214 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:42:02.224 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:42:02.302 INFO  AUTOMATION - Tomando captura
+16:42:02.314 INFO  AUTOMATION - Page Source guardado en: target/pageSource_Verificar_la_url_fallida.html
+16:51:33.763 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:51:37.356 INFO  AUTOMATION - Abriendo la pagina web
+16:51:40.292 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:51:40.323 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:51:40.827 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:51:44.605 INFO  AUTOMATION - Abriendo la pagina web
+16:51:47.930 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:51:47.955 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:51:48.109 INFO  AUTOMATION - Tomando captura
+16:51:48.211 INFO  AUTOMATION - Page Source guardado en: target/pagesource_Verificar_la_url_fallida.html
+16:51:49.141 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:51:52.701 INFO  AUTOMATION - Abriendo la pagina web
+16:51:55.586 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:51:55.595 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:51:55.937 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:51:57.987 INFO  AUTOMATION - Abriendo la pagina web
+16:52:00.779 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:52:00.789 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:52:00.897 INFO  AUTOMATION - Tomando captura
+16:52:00.911 INFO  AUTOMATION - Page Source guardado en: target/pagesource_Verificar_la_url_fallida.html
+16:19:41.398 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:19:48.337 INFO  AUTOMATION - Abriendo la pagina web
+16:19:51.929 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:19:51.973 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:19:53.061 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:19:54.596 INFO  AUTOMATION - Abriendo la pagina web
+16:19:57.358 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:19:57.389 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:19:57.487 INFO  AUTOMATION - Tomando captura
+16:19:57.515 INFO  AUTOMATION - Page Source guardado en: target/pagesource_Verificar_la_url_fallida.html
+16:19:57.986 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:19:59.346 INFO  AUTOMATION - Abriendo la pagina web
+16:20:02.085 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:20:02.097 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:20:02.521 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:20:04.230 INFO  AUTOMATION - Abriendo la pagina web
+16:20:07.847 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:20:07.854 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:20:07.952 INFO  AUTOMATION - Tomando captura
+16:20:08.016 INFO  AUTOMATION - Page Source guardado en: target/pagesource_Verificar_la_url_fallida.html
+16:23:19.737 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:23:23.078 INFO  AUTOMATION - Abriendo la pagina web
+16:23:25.825 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:23:25.854 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:23:26.387 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:23:27.863 INFO  AUTOMATION - Abriendo la pagina web
+16:23:31.215 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:23:31.247 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:23:32.105 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+16:23:33.513 INFO  AUTOMATION - Abriendo la pagina web
+16:23:36.361 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:23:36.364 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+16:23:36.773 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:23:38.244 INFO  AUTOMATION - Abriendo la pagina web
+16:23:41.042 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:23:41.047 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+20:05:33.453 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+20:05:38.207 INFO  AUTOMATION - Abriendo la pagina web
+20:05:41.058 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+20:05:41.089 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+20:05:41.686 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+20:05:43.157 INFO  AUTOMATION - Abriendo la pagina web
+20:05:45.281 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+20:05:45.281 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+20:05:46.144 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+20:05:47.704 INFO  AUTOMATION - Abriendo la pagina web
+20:05:50.761 INFO  AUTOMATION - Abriendo la pagina web 1
+20:05:52.012 INFO  AUTOMATION - Abriendo la pagina web 2
+20:05:57.216 INFO  AUTOMATION - URLs obtenidas
+20:05:57.231 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: PASSED
+20:05:57.903 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+20:05:59.687 INFO  AUTOMATION - Abriendo la pagina web
+20:06:02.374 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+20:06:02.374 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+20:06:02.899 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+20:06:04.776 INFO  AUTOMATION - Abriendo la pagina web
+20:06:06.868 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+20:06:06.883 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+20:06:07.500 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+20:06:08.903 INFO  AUTOMATION - Abriendo la pagina web
+20:06:11.525 INFO  AUTOMATION - Abriendo la pagina web 1
+20:06:12.737 INFO  AUTOMATION - Abriendo la pagina web 2
+20:06:17.635 INFO  AUTOMATION - URLs obtenidas
+20:06:17.635 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: PASSED
+20:13:48.554 INFO  AUTOMATION - Inicializando escenario: Login válido
+20:13:53.510 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+20:13:54.109 INFO  AUTOMATION - Inicializando escenario: Login invalido
+20:13:57.214 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+20:15:24.826 INFO  AUTOMATION - Inicializando escenario: Login válido
+20:15:29.559 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+20:15:30.193 INFO  AUTOMATION - Inicializando escenario: Login invalido
+20:15:33.530 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+20:19:53.890 INFO  AUTOMATION - Inicializando escenario: Login invalido
+20:20:00.831 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+16:40:20.290 INFO  AUTOMATION - Inicializando escenario: Login válido
+16:40:33.299 INFO  AUTOMATION - Inicializando escenario: Login válido
+16:40:35.060 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+16:40:39.884 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:40:40.808 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+16:40:46.176 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+16:41:11.669 INFO  AUTOMATION - Inicializando escenario: Login válido
+16:41:17.481 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+16:41:26.616 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:41:31.090 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+16:42:18.116 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:42:22.586 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+16:43:52.769 INFO  AUTOMATION - Inicializando escenario: Login v�lido
+16:43:56.876 INFO  AUTOMATION - Finalizando escenario: Login v�lido - estado: UNDEFINED
+16:43:57.288 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:43:59.575 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:44:00.008 INFO  AUTOMATION - Inicializando escenario: Login v�lido
+16:44:02.682 INFO  AUTOMATION - Finalizando escenario: Login v�lido - estado: UNDEFINED
+16:44:03.041 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:44:05.247 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:45:46.340 INFO  AUTOMATION - Inicializando escenario: Login v�lido
+16:45:50.448 INFO  AUTOMATION - Finalizando escenario: Login v�lido - estado: UNDEFINED
+16:45:50.895 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:45:53.478 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:45:53.987 INFO  AUTOMATION - Inicializando escenario: Login v�lido
+16:45:57.627 INFO  AUTOMATION - Finalizando escenario: Login v�lido - estado: UNDEFINED
+16:45:58.114 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:46:00.420 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:46:33.716 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:46:39.393 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+16:47:24.236 INFO  AUTOMATION - Inicializando escenario: Login v�lido
+16:47:27.519 INFO  AUTOMATION - Finalizando escenario: Login v�lido - estado: UNDEFINED
+16:47:27.909 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:47:30.424 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:47:31.858 INFO  AUTOMATION - Inicializando escenario: Login v�lido
+16:47:34.474 INFO  AUTOMATION - Finalizando escenario: Login v�lido - estado: UNDEFINED
+16:47:34.838 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:47:37.144 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:49:09.002 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:49:12.263 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:49:12.793 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:49:15.342 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:50:22.139 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:50:26.321 INFO  AUTOMATION - Abriendo la pagina web
+16:50:29.300 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:50:29.332 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:52:03.309 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:52:07.822 INFO  AUTOMATION - Abriendo la pagina web
+16:52:10.613 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:52:10.657 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:52:11.304 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:52:14.153 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:52:15.044 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:52:17.036 INFO  AUTOMATION - Abriendo la pagina web
+16:52:19.937 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:52:19.945 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:52:20.432 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:52:23.363 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:54:17.228 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:54:21.220 INFO  AUTOMATION - Abriendo la pagina web
+16:54:23.404 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:54:23.465 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:54:24.203 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:54:26.623 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:54:27.096 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+16:54:29.290 INFO  AUTOMATION - Abriendo la pagina web
+16:54:32.733 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+16:54:32.740 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+16:54:33.240 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:54:35.571 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+16:55:56.206 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:56:00.538 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+17:00:01.315 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:00:08.269 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+17:01:15.826 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:01:19.876 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:01:20.639 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:01:23.276 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:11:51.290 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:11:56.383 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+17:12:43.179 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:12:46.903 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:12:47.368 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:12:49.414 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:13:36.797 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:13:40.099 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:13:40.557 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:13:42.526 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:16:55.757 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:16:58.535 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:16:59.175 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:17:02.953 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:24:45.617 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:24:51.168 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+17:25:23.634 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:25:26.796 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:25:27.393 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:25:30.005 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:26:02.682 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:26:06.188 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:26:20.524 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:26:24.088 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:40:38.854 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:40:45.441 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+17:41:10.290 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:41:12.973 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:41:13.523 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:41:15.690 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:42:04.658 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:42:10.806 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:42:11.609 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:42:14.463 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:57:22.512 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:57:28.561 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:57:29.657 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:57:31.849 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:57:50.305 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:57:53.771 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+18:05:09.310 INFO  AUTOMATION - Inicializando escenario: Login invalido
+18:05:16.440 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+18:05:45.664 INFO  AUTOMATION - Inicializando escenario: Login invalido
+18:05:51.665 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+18:05:52.790 INFO  AUTOMATION - Inicializando escenario: Login invalido
+18:05:56.808 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+18:29:09.106 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:29:15.662 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: UNDEFINED
+18:37:20.787 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:37:26.331 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: FAILED
+18:39:37.029 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:39:42.167 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: UNDEFINED
+18:40:08.900 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:40:13.739 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+18:40:22.119 INFO  AUTOMATION - Inicializando escenario: Login invalido
+18:40:31.592 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+18:42:55.879 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:43:00.089 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+18:43:01.021 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:43:03.929 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+19:34:37.364 INFO  AUTOMATION - Inicializando escenario: Login invalido
+19:34:43.772 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+19:51:10.302 INFO  AUTOMATION - Inicializando escenario: Login invalido
+19:51:16.973 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: UNDEFINED
+17:23:39.325 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:23:47.001 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+17:27:07.678 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:27:13.491 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+17:27:14.220 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:27:17.300 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: FAILED
+17:32:12.953 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:32:19.350 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+17:35:05.632 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:35:10.980 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+17:35:11.555 INFO  AUTOMATION - Inicializando escenario: Login invalido
+17:35:14.381 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+18:37:46.015 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+18:37:52.934 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: FAILED
+18:44:11.455 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+18:44:19.102 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:00:21.956 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:00:27.666 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:00:59.299 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:01:03.871 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:25:06.987 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:25:10.346 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: FAILED
+19:25:24.044 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:25:26.747 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: FAILED
+19:26:39.025 INFO  AUTOMATION - Inicializando escenario: Login válido
+19:26:42.014 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: FAILED
+19:26:42.595 INFO  AUTOMATION - Inicializando escenario: Login válido
+19:26:45.798 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: FAILED
+19:27:27.467 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:27:30.311 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: FAILED
+19:28:12.520 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:28:15.698 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: FAILED
+19:43:25.167 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:43:34.135 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:44:26.131 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:44:30.688 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:44:39.766 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:44:44.934 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:51:08.147 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:51:13.575 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:51:34.540 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:51:39.904 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:52:13.879 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:52:18.198 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:52:44.654 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:52:49.976 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:55:11.011 INFO  AUTOMATION - Inicializando escenario: Login invalido
+19:55:19.344 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+19:55:53.111 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:56:00.458 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+19:57:01.612 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+19:57:08.187 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+14:42:02.141 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+14:42:12.850 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+14:43:01.431 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+14:43:06.648 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+14:56:22.968 INFO  AUTOMATION - Inicializando escenario: Login invalido
+14:56:28.599 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+14:56:29.293 INFO  AUTOMATION - Inicializando escenario: Login invalido
+14:56:33.259 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+16:26:09.653 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro
+16:26:16.069 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro - estado: PASSED
+16:30:31.590 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro
+16:30:38.649 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro - estado: PASSED
+16:31:15.201 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro
+16:31:23.321 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro - estado: PASSED
+16:34:12.677 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro
+16:34:19.334 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro - estado: PASSED
+16:34:30.007 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro
+16:34:36.499 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro - estado: PASSED
+16:35:49.020 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro
+16:35:55.306 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro - estado: PASSED
+16:40:20.805 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro z-a
+16:40:27.415 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro z-a - estado: PASSED
+16:40:36.219 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro z-a
+16:40:42.645 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro z-a - estado: PASSED
+16:23:50.439 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro menor a mayor precio
+16:24:00.242 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro menor a mayor precio - estado: PASSED
+16:27:13.824 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro z-a
+16:27:20.533 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro z-a - estado: PASSED
+16:27:33.765 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro menor a mayor precio
+16:27:40.271 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro menor a mayor precio - estado: PASSED
+16:44:20.348 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro menor a mayor precio
+16:44:28.866 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro menor a mayor precio - estado: PASSED
+16:45:42.062 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:45:46.098 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+16:45:46.582 INFO  AUTOMATION - Inicializando escenario: Login invalido
+16:45:49.513 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+16:45:57.327 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro menor a mayor precio
+16:46:03.625 INFO  AUTOMATION - SE VALIDAN LOS PRECIOS CORRECTAMENTE
+16:46:03.628 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro menor a mayor precio - estado: PASSED
+16:47:03.507 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro menor a mayor precio
+16:47:09.942 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro menor a mayor precio - estado: FAILED
+17:27:25.107 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro menor a mayor precio
+17:27:53.778 INFO  AUTOMATION - SE VALIDAN LOS PRECIOS CORRECTAMENTE
+17:27:53.783 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro menor a mayor precio - estado: PASSED
+17:27:54.976 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro menor a mayor precio
+17:27:59.261 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro menor a mayor precio - estado: FAILED
+17:29:42.464 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro menor a mayor precio
+17:29:49.172 INFO  AUTOMATION - SE VALIDAN LOS PRECIOS CORRECTAMENTE
+17:29:49.176 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro menor a mayor precio - estado: PASSED
+17:29:49.900 INFO  AUTOMATION - Inicializando escenario: Seleccionar filtro menor a mayor precio
+17:29:53.476 INFO  AUTOMATION - Finalizando escenario: Seleccionar filtro menor a mayor precio - estado: FAILED
+17:31:30.124 INFO  AUTOMATION - Inicializando escenario: Validar redes sociales
+17:31:35.041 INFO  AUTOMATION - Finalizando escenario: Validar redes sociales - estado: PASSED
+18:22:19.189 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:22:39.678 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: FAILED
+18:22:58.669 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:23:14.725 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: FAILED
+18:23:28.777 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:23:43.724 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: FAILED
+18:24:28.683 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:24:43.217 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: FAILED
+18:37:00.511 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:37:17.769 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: FAILED
+18:42:21.881 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:42:36.183 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: FAILED
+18:43:28.852 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:43:34.104 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: FAILED
+18:44:32.865 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:44:37.512 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: FAILED
+18:45:12.599 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:45:17.517 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: FAILED
+19:04:57.086 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+19:05:02.998 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: PASSED
+19:05:46.217 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+19:05:51.186 INFO  AUTOMATION - validando href about
+19:05:51.186 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: PASSED
+17:49:09.412 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+17:49:16.953 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: PASSED
+17:50:07.051 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+17:50:11.939 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: FAILED
+17:50:48.181 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+17:50:52.831 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: FAILED
+17:51:47.343 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+17:51:52.304 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: FAILED
+17:55:01.640 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+17:55:06.496 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: FAILED
+17:56:57.329 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+17:57:04.414 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: PASSED
+17:57:18.730 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+17:57:25.742 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: PASSED
+17:58:09.828 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+17:58:16.446 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: PASSED
+20:32:19.080 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+20:32:28.610 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: PASSED
+20:32:40.629 INFO  AUTOMATION - Inicializando escenario: Login invalido
+20:32:47.693 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+20:32:48.192 INFO  AUTOMATION - Inicializando escenario: Login invalido
+20:32:51.197 INFO  AUTOMATION - Finalizando escenario: Login invalido - estado: PASSED
+19:50:07.141 INFO  AUTOMATION - Inicializando escenario: A B testing
+19:50:12.790 INFO  AUTOMATION - Abriendo la pagina web
+19:50:14.929 INFO  AUTOMATION - Finalizando escenario: A B testing - estado: PASSED
+18:38:04.290 INFO  AUTOMATION - Inicializando escenario: A B testing
+18:38:12.411 INFO  AUTOMATION - Finalizando escenario: A B testing - estado: FAILED
+18:38:49.526 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+18:39:01.971 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: PASSED
+18:46:28.937 INFO  AUTOMATION - Inicializando escenario: A B testing
+18:46:32.518 INFO  AUTOMATION - Abriendo la pagina web
+18:46:34.810 INFO  AUTOMATION - Finalizando escenario: A B testing - estado: PASSED
+18:49:11.588 INFO  AUTOMATION - Inicializando escenario: A B testing
+18:49:14.588 INFO  AUTOMATION - Abriendo la pagina web
+18:49:16.865 INFO  AUTOMATION - Finalizando escenario: A B testing - estado: PASSED
+18:50:44.552 INFO  AUTOMATION - Inicializando escenario: A B testing
+18:50:47.411 INFO  AUTOMATION - Abriendo la pagina web
+18:50:49.666 INFO  AUTOMATION - Finalizando escenario: A B testing - estado: PASSED
+18:52:27.578 INFO  AUTOMATION - Inicializando escenario: A B testing
+18:52:30.423 INFO  AUTOMATION - Abriendo la pagina web
+18:52:32.875 INFO  AUTOMATION - Finalizando escenario: A B testing - estado: FAILED
+19:31:29.707 INFO  AUTOMATION - Inicializando escenario: A B testing
+19:31:33.584 INFO  AUTOMATION - Abriendo la pagina web
+19:31:35.886 INFO  AUTOMATION - Finalizando escenario: A B testing - estado: PASSED
+17:13:11.050 INFO  AUTOMATION - Inicializando escenario: Add Remove Elements
+17:13:15.982 INFO  AUTOMATION - Abriendo la pagina web
+17:13:18.473 INFO  AUTOMATION - Finalizando escenario: Add Remove Elements - estado: PASSED
+17:38:26.671 INFO  AUTOMATION - Inicializando escenario: Basic Auth
+17:38:30.464 INFO  AUTOMATION - Abriendo la pagina web
+17:38:33.007 INFO  AUTOMATION - Finalizando escenario: Basic Auth - estado: PASSED
+17:39:14.341 INFO  AUTOMATION - Inicializando escenario: Basic Auth
+17:39:17.371 INFO  AUTOMATION - Abriendo la pagina web
+17:39:21.940 INFO  AUTOMATION - Finalizando escenario: Basic Auth - estado: PASSED
+19:18:23.273 INFO  AUTOMATION - Inicializando escenario: Add Remove Elements
+19:18:28.789 INFO  AUTOMATION - Abriendo la pagina web
+19:18:31.803 INFO  AUTOMATION - Finalizando escenario: Add Remove Elements - estado: PASSED
+19:19:49.353 INFO  AUTOMATION - Inicializando escenario: Add Remove Elements
+19:19:52.287 INFO  AUTOMATION - Abriendo la pagina web
+19:19:55.090 INFO  AUTOMATION - Finalizando escenario: Add Remove Elements - estado: PASSED
+19:22:35.591 INFO  AUTOMATION - Inicializando escenario: Add Remove Elements
+19:22:39.843 INFO  AUTOMATION - Abriendo la pagina web
+19:22:42.810 INFO  AUTOMATION - Finalizando escenario: Add Remove Elements - estado: PASSED
+20:07:43.195 INFO  AUTOMATION - Inicializando escenario: Broken Images
+20:07:48.571 INFO  AUTOMATION - Abriendo la pagina web
+20:07:51.049 INFO  AUTOMATION - validando imagenes rotas
+20:07:51.052 INFO  AUTOMATION - Finalizando escenario: Broken Images - estado: PASSED
+18:28:57.500 INFO  AUTOMATION - Inicializando escenario: Dropdown
+18:29:02.768 INFO  AUTOMATION - Abriendo la pagina web
+18:29:05.400 INFO  AUTOMATION - Finalizando escenario: Dropdown - estado: PASSED
+18:30:24.689 INFO  AUTOMATION - Inicializando escenario: Dropdown
+18:30:27.569 INFO  AUTOMATION - Abriendo la pagina web
+18:30:30.055 INFO  AUTOMATION - Finalizando escenario: Dropdown - estado: PASSED
+18:56:50.841 INFO  AUTOMATION - Inicializando escenario: Dom desafiante
+18:57:00.201 INFO  AUTOMATION - Abriendo la pagina web
+18:57:03.551 INFO  AUTOMATION - validando botones dinamicos
+18:57:03.559 INFO  AUTOMATION - Finalizando escenario: Dom desafiante - estado: PASSED
+19:28:08.922 INFO  AUTOMATION - Inicializando escenario: Dom desafiante
+19:28:14.864 INFO  AUTOMATION - Abriendo la pagina web
+19:28:19.172 INFO  AUTOMATION - validando botones dinamicos
+19:28:19.804 INFO  AUTOMATION - Finalizando escenario: Dom desafiante - estado: PASSED
+19:29:15.164 INFO  AUTOMATION - Inicializando escenario: Dom desafiante
+19:29:18.971 INFO  AUTOMATION - Abriendo la pagina web
+19:29:22.432 INFO  AUTOMATION - validando botones dinamicos
+19:29:23.072 INFO  AUTOMATION - Finalizando escenario: Dom desafiante - estado: PASSED
+19:34:47.426 INFO  AUTOMATION - Inicializando escenario: Dom desafiante
+19:34:50.481 INFO  AUTOMATION - Abriendo la pagina web
+19:34:53.829 INFO  AUTOMATION - validando botones dinamicos
+19:34:54.412 INFO  AUTOMATION - Finalizando escenario: Dom desafiante - estado: FAILED
+19:35:56.845 INFO  AUTOMATION - Inicializando escenario: Dom desafiante
+19:35:59.945 INFO  AUTOMATION - Abriendo la pagina web
+19:36:03.594 INFO  AUTOMATION - validando botones dinamicos
+19:36:04.139 INFO  AUTOMATION - Finalizando escenario: Dom desafiante - estado: PASSED
+19:48:37.840 INFO  AUTOMATION - Inicializando escenario: Dom desafiante
+19:48:40.668 INFO  AUTOMATION - Abriendo la pagina web
+19:48:44.138 INFO  AUTOMATION - validando botones dinamicos
+19:48:44.521 INFO  AUTOMATION - Finalizando escenario: Dom desafiante - estado: PASSED
+17:06:18.562 INFO  AUTOMATION - Inicializando escenario: checkbox
+17:06:24.178 INFO  AUTOMATION - Abriendo la pagina web
+17:06:26.706 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: PASSED
+17:08:44.107 INFO  AUTOMATION - Inicializando escenario: checkbox
+17:08:47.186 INFO  AUTOMATION - Abriendo la pagina web
+17:08:49.529 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: PASSED
+17:19:08.046 INFO  AUTOMATION - Inicializando escenario: checkbox
+17:19:12.087 INFO  AUTOMATION - Abriendo la pagina web
+17:19:15.058 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: PASSED
+17:36:21.075 INFO  AUTOMATION - Inicializando escenario: checkbox
+17:36:25.247 INFO  AUTOMATION - Abriendo la pagina web
+17:36:27.787 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: PASSED
+17:38:19.661 INFO  AUTOMATION - Inicializando escenario: checkbox
+17:38:23.624 INFO  AUTOMATION - Abriendo la pagina web
+17:38:26.358 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: PASSED
+19:25:07.762 INFO  AUTOMATION - Inicializando escenario: checkbox
+19:25:13.174 INFO  AUTOMATION - Abriendo la pagina web
+19:25:15.592 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: FAILED
+19:28:39.354 INFO  AUTOMATION - Inicializando escenario: checkbox
+19:28:43.221 INFO  AUTOMATION - Abriendo la pagina web
+19:28:45.612 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: FAILED
+19:46:12.594 INFO  AUTOMATION - Inicializando escenario: checkbox
+19:46:16.984 INFO  AUTOMATION - Abriendo la pagina web
+19:46:19.644 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: FAILED
+19:47:28.842 INFO  AUTOMATION - Inicializando escenario: checkbox
+19:47:32.153 INFO  AUTOMATION - Abriendo la pagina web
+19:47:34.675 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: FAILED
+19:48:15.696 INFO  AUTOMATION - Inicializando escenario: checkbox
+19:48:18.853 INFO  AUTOMATION - Abriendo la pagina web
+19:48:21.294 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: PASSED
+15:47:10.968 INFO  AUTOMATION - Inicializando escenario: checkbox
+15:47:16.142 INFO  AUTOMATION - Abriendo la pagina web
+15:47:19.403 INFO  AUTOMATION - Finalizando escenario: checkbox - estado: PASSED
+15:52:31.302 INFO  AUTOMATION - Inicializando escenario: Dom desafiante
+15:52:34.895 INFO  AUTOMATION - Abriendo la pagina web
+15:52:38.056 INFO  AUTOMATION - validando botones dinamicos
+15:52:38.474 INFO  AUTOMATION - Finalizando escenario: Dom desafiante - estado: PASSED
+17:52:46.575 INFO  AUTOMATION - Inicializando escenario: Context Menu
+17:52:54.968 INFO  AUTOMATION - Abriendo la pagina web
+17:52:57.550 INFO  AUTOMATION - Finalizando escenario: Context Menu - estado: PASSED
+17:54:41.489 INFO  AUTOMATION - Inicializando escenario: Context Menu
+17:54:44.525 INFO  AUTOMATION - Abriendo la pagina web
+17:54:47.045 INFO  AUTOMATION - Finalizando escenario: Context Menu - estado: PASSED
+17:55:08.739 INFO  AUTOMATION - Inicializando escenario: Context Menu
+17:55:12.085 INFO  AUTOMATION - Abriendo la pagina web
+17:55:14.691 INFO  AUTOMATION - Finalizando escenario: Context Menu - estado: PASSED
+17:55:59.093 INFO  AUTOMATION - Inicializando escenario: Context Menu
+17:56:02.273 INFO  AUTOMATION - Abriendo la pagina web
+17:56:04.862 INFO  AUTOMATION - Finalizando escenario: Context Menu - estado: PASSED
+18:08:29.964 INFO  AUTOMATION - Inicializando escenario: Disappearing Elements
+18:08:35.712 INFO  AUTOMATION - Abriendo la pagina web
+18:08:38.199 INFO  AUTOMATION - Finalizando escenario: Disappearing Elements - estado: PASSED
+18:10:44.286 INFO  AUTOMATION - Inicializando escenario: Disappearing Elements
+18:10:48.439 INFO  AUTOMATION - Abriendo la pagina web
+18:10:53.228 INFO  AUTOMATION - Finalizando escenario: Disappearing Elements - estado: PASSED
+18:19:39.201 INFO  AUTOMATION - Inicializando escenario: Disappearing Elements
+18:19:43.392 INFO  AUTOMATION - Abriendo la pagina web
+18:19:48.262 INFO  AUTOMATION - Finalizando escenario: Disappearing Elements - estado: PASSED
+19:32:50.088 INFO  AUTOMATION - Inicializando escenario: Drag and Drop
+19:32:55.883 INFO  AUTOMATION - Abriendo la pagina web
+19:32:58.795 INFO  steps.Automatizacion2 - Escenario para mover cuadros Drag and Drop
+19:32:58.801 INFO  AUTOMATION - Finalizando escenario: Drag and Drop - estado: PASSED
+18:37:49.551 INFO  AUTOMATION - Inicializando escenario: Dynamic Content - refrescar pagina
+18:37:54.416 INFO  AUTOMATION - Abriendo la pagina web
+18:37:57.178 INFO  AUTOMATION - Finalizando escenario: Dynamic Content - refrescar pagina - estado: FAILED
+18:42:14.695 INFO  AUTOMATION - Inicializando escenario: Dynamic Content - refrescar pagina
+18:42:18.378 INFO  AUTOMATION - Abriendo la pagina web
+18:42:21.306 INFO  AUTOMATION - Finalizando escenario: Dynamic Content - refrescar pagina - estado: FAILED
+18:44:27.309 INFO  AUTOMATION - Inicializando escenario: Dynamic Content - refrescar pagina
+18:44:30.571 INFO  AUTOMATION - Abriendo la pagina web
+18:44:33.168 INFO  AUTOMATION - Finalizando escenario: Dynamic Content - refrescar pagina - estado: PASSED
+18:49:02.840 INFO  AUTOMATION - Inicializando escenario: Dynamic Content - refrescar pagina
+18:49:05.872 INFO  AUTOMATION - Abriendo la pagina web
+18:49:08.582 INFO  AUTOMATION - Finalizando escenario: Dynamic Content - refrescar pagina - estado: PASSED
+18:49:26.048 INFO  AUTOMATION - Inicializando escenario: Dynamic Content - refrescar pagina
+18:49:28.984 INFO  AUTOMATION - Abriendo la pagina web
+18:49:31.677 INFO  AUTOMATION - Finalizando escenario: Dynamic Content - refrescar pagina - estado: PASSED
+16:05:59.017 INFO  AUTOMATION - Inicializando escenario: Dynamic Content - contenido parcial
+16:06:04.879 INFO  AUTOMATION - Abriendo la pagina web
+16:06:08.143 INFO  steps.Automatizacion2 - Validando contenido parcial
+16:06:08.149 INFO  AUTOMATION - Finalizando escenario: Dynamic Content - contenido parcial - estado: PASSED
+16:06:31.771 INFO  AUTOMATION - Inicializando escenario: Dynamic Content - contenido parcial
+16:06:35.790 INFO  AUTOMATION - Abriendo la pagina web
+16:06:39.099 INFO  steps.Automatizacion2 - Validando contenido parcial
+16:06:39.102 INFO  AUTOMATION - Finalizando escenario: Dynamic Content - contenido parcial - estado: PASSED
+16:37:20.995 INFO  AUTOMATION - Inicializando escenario: Dynamic Controls - habilitar textbox
+16:37:26.022 INFO  AUTOMATION - Abriendo la pagina web
+16:37:32.200 INFO  steps.Automatizacion2 - ingresando caracteres al textbox
+16:37:32.202 INFO  AUTOMATION - Finalizando escenario: Dynamic Controls - habilitar textbox - estado: PASSED
+16:49:13.994 INFO  AUTOMATION - Inicializando escenario: Dynamic Controls - remover checkbox
+16:49:22.551 INFO  AUTOMATION - Abriendo la pagina web
+16:49:28.569 INFO  AUTOMATION - Finalizando escenario: Dynamic Controls - remover checkbox - estado: PASSED
+17:09:28.396 INFO  AUTOMATION - Inicializando escenario: Dynamic Controls - remover checkbox
+17:09:32.672 INFO  AUTOMATION - Abriendo la pagina web
+17:09:42.129 INFO  AUTOMATION - Finalizando escenario: Dynamic Controls - remover checkbox - estado: PASSED
+17:10:42.940 INFO  AUTOMATION - Inicializando escenario: Dynamic Controls - remover checkbox
+17:10:46.268 INFO  AUTOMATION - Abriendo la pagina web
+17:10:55.663 INFO  AUTOMATION - Finalizando escenario: Dynamic Controls - remover checkbox - estado: PASSED
+18:10:24.866 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+18:10:31.337 INFO  AUTOMATION - Abriendo la pagina web
+18:10:33.421 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: FAILED
+18:57:09.921 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+18:57:14.331 INFO  AUTOMATION - Abriendo la pagina web
+18:57:26.471 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: FAILED
+19:00:21.841 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+19:00:27.117 INFO  AUTOMATION - Abriendo la pagina web
+19:00:42.714 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: FAILED
+19:03:34.783 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+19:03:39.621 INFO  AUTOMATION - Abriendo la pagina web
+19:03:54.912 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: FAILED
+19:04:44.017 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+19:04:48.001 INFO  AUTOMATION - Abriendo la pagina web
+19:05:02.583 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: FAILED
+19:05:12.606 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+19:05:16.037 INFO  AUTOMATION - Abriendo la pagina web
+19:05:18.203 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: FAILED
+19:09:40.199 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+19:09:43.790 INFO  AUTOMATION - Abriendo la pagina web
+19:09:49.027 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: FAILED
+19:13:31.705 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+19:13:36.578 INFO  AUTOMATION - Abriendo la pagina web
+19:13:44.198 INFO  steps.Automatizacion4 - finalizado el Scenario  Navegar en una Nueva pestaña
+19:13:44.202 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: PASSED
+16:29:19.607 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+16:29:25.982 INFO  AUTOMATION - Abriendo la pagina web
+16:29:31.708 INFO  steps.Automatizacion4 - finalizado el Scenario  Navegar en una Nueva pestaña
+16:29:31.713 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: PASSED
+16:29:44.027 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva ventana
+16:29:47.591 INFO  AUTOMATION - Abriendo la pagina web
+16:29:52.913 INFO  steps.Automatizacion4 - finalizado el Scenario  Navegar en una Nueva pestaña
+16:29:52.928 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva ventana - estado: PASSED
+16:26:43.191 INFO  AUTOMATION - Inicializando escenario: Navegar a un iframe
+16:26:48.889 INFO  AUTOMATION - Abriendo la pagina web
+16:27:04.676 INFO  AUTOMATION - Finalizando escenario: Navegar a un iframe - estado: FAILED
+16:30:52.969 INFO  AUTOMATION - Inicializando escenario: Navegar a un iframe
+16:30:56.131 INFO  AUTOMATION - Abriendo la pagina web
+16:31:01.639 INFO  AUTOMATION - Finalizando escenario: Navegar a un iframe - estado: PASSED
+18:52:25.746 INFO  AUTOMATION - Inicializando escenario: Ingresar Mayusculas y munisculas
+18:52:32.240 INFO  AUTOMATION - Finalizando escenario: Ingresar Mayusculas y munisculas - estado: PASSED
+19:17:18.172 INFO  AUTOMATION - Inicializando escenario: Ingresar Mayusculas y munisculas
+19:17:23.683 INFO  AUTOMATION - Finalizando escenario: Ingresar Mayusculas y munisculas - estado: PASSED
+15:31:21.787 INFO  AUTOMATION - Inicializando escenario: Validar scroll
+15:31:29.899 INFO  AUTOMATION - Finalizando escenario: Validar scroll - estado: PASSED
+15:36:15.122 INFO  AUTOMATION - Inicializando escenario: Validar scroll
+15:36:22.196 INFO  AUTOMATION - Finalizando escenario: Validar scroll - estado: PASSED
+15:49:21.713 INFO  AUTOMATION - Inicializando escenario: Validar scroll
+15:49:27.859 INFO  AUTOMATION - Finalizando escenario: Validar scroll - estado: PASSED
+15:51:09.596 INFO  AUTOMATION - Inicializando escenario: Validar scroll
+15:51:14.710 INFO  AUTOMATION - Finalizando escenario: Validar scroll - estado: PASSED
+16:35:47.295 INFO  AUTOMATION - Inicializando escenario: Validar persistencia de sesión mediante cookies
+16:35:54.491 INFO  steps.Automatizacion2 - Terminando validacion cookie existente
+16:35:54.577 INFO  steps.Automatizacion2 - Elominacion cookie con exito
+16:35:54.586 INFO  AUTOMATION - Finalizando escenario: Validar persistencia de sesión mediante cookies - estado: PASSED
+16:45:18.563 INFO  AUTOMATION - Inicializando escenario: Inyectar cookie para bypass de autenticación
+16:45:23.799 INFO  steps.Automatizacion2 - creando cookie con exito
+16:46:14.311 INFO  AUTOMATION - Finalizando escenario: Inyectar cookie para bypass de autenticación - estado: FAILED
+16:49:12.491 INFO  AUTOMATION - Inicializando escenario: consultar un producto
+16:49:19.176 INFO  AUTOMATION - Finalizando escenario: consultar un producto - estado: PASSED
+16:51:29.731 INFO  AUTOMATION - Inicializando escenario: Inyectar cookie para bypass de autenticación
+16:51:34.668 INFO  steps.Automatizacion2 - creando cookie con exito
+16:51:34.751 INFO  AUTOMATION - Finalizando escenario: Inyectar cookie para bypass de autenticación - estado: FAILED
+16:54:31.775 INFO  AUTOMATION - Inicializando escenario: Inyectar cookie para bypass de autenticación
+16:54:35.922 INFO  steps.Automatizacion2 - creando cookie con exito
+16:54:36.010 INFO  AUTOMATION - Finalizando escenario: Inyectar cookie para bypass de autenticación - estado: FAILED
+16:58:50.550 INFO  AUTOMATION - Inicializando escenario: Inyectar cookie para bypass de autenticación
+16:58:56.034 INFO  steps.Automatizacion2 - creando cookie con exito
+16:58:56.109 INFO  AUTOMATION - Finalizando escenario: Inyectar cookie para bypass de autenticación - estado: FAILED
+17:01:20.745 INFO  AUTOMATION - Inicializando escenario: Inyectar cookie para bypass de autenticación
+17:01:27.361 INFO  steps.Automatizacion2 - creando cookie con exito
+17:01:27.434 INFO  AUTOMATION - Finalizando escenario: Inyectar cookie para bypass de autenticación - estado: FAILED
+17:12:45.671 INFO  AUTOMATION - Inicializando escenario: Inyectar cookie para bypass de autenticación
+17:12:51.015 INFO  steps.Automatizacion2 - creando cookie con exito
+17:12:51.086 INFO  AUTOMATION - Finalizando escenario: Inyectar cookie para bypass de autenticación - estado: FAILED
+17:21:44.566 INFO  AUTOMATION - Inicializando escenario: Inyectar cookie para bypass de autenticación
+17:21:49.406 INFO  steps.Automatizacion2 - creando cookie con exito
+17:21:49.445 INFO  steps.Automatizacion2 - validando que la cookie creada siga viva
+17:21:49.449 INFO  AUTOMATION - Finalizando escenario: Inyectar cookie para bypass de autenticación - estado: PASSED
+19:16:06.897 INFO  AUTOMATION - Inicializando escenario: Cargar un archivo a la pagina web
+19:16:17.402 INFO  AUTOMATION - Abriendo la pagina web
+19:16:32.409 INFO  AUTOMATION - Finalizando escenario: Cargar un archivo a la pagina web - estado: FAILED
+19:23:33.475 INFO  AUTOMATION - Inicializando escenario: Cargar un archivo a la pagina web
+19:23:37.291 INFO  AUTOMATION - Abriendo la pagina web
+19:23:52.644 INFO  AUTOMATION - Finalizando escenario: Cargar un archivo a la pagina web - estado: FAILED
+18:44:22.735 INFO  AUTOMATION - Inicializando escenario: Cargar un archivo a la pagina web
+18:44:34.186 INFO  AUTOMATION - Abriendo la pagina web
+18:44:38.591 INFO  AUTOMATION - Abriendo la pagina web
+18:44:42.172 INFO  AUTOMATION - Finalizando escenario: Cargar un archivo a la pagina web - estado: FAILED
+18:45:37.588 INFO  AUTOMATION - Inicializando escenario: Cargar un archivo a la pagina web
+18:45:41.037 INFO  AUTOMATION - Abriendo la pagina web
+18:45:45.032 INFO  AUTOMATION - Abriendo la pagina web
+18:45:48.561 INFO  AUTOMATION - Finalizando escenario: Cargar un archivo a la pagina web - estado: PASSED
+17:01:33.441 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+17:01:45.233 INFO  AUTOMATION - Abriendo la pagina web
+17:01:49.636 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+17:02:33.137 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+17:02:36.557 INFO  AUTOMATION - Abriendo la pagina web
+17:02:40.889 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+17:10:17.876 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+17:10:22.546 INFO  AUTOMATION - Abriendo la pagina web
+17:10:29.864 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+17:14:33.497 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+17:14:36.978 INFO  AUTOMATION - Abriendo la pagina web
+17:14:44.630 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+18:58:14.669 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+18:58:20.049 INFO  AUTOMATION - Abriendo la pagina web
+18:58:27.384 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+19:10:22.625 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+19:10:26.669 INFO  AUTOMATION - Abriendo la pagina web
+19:10:34.134 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+19:25:11.413 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+19:25:15.814 INFO  AUTOMATION - Abriendo la pagina web
+19:25:23.259 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+19:27:01.791 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+19:27:05.941 INFO  AUTOMATION - Abriendo la pagina web
+19:27:13.405 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+19:27:35.845 INFO  AUTOMATION - Inicializando escenario: Navegar a un iframe
+19:27:40.105 INFO  AUTOMATION - Abriendo la pagina web
+19:27:45.769 INFO  AUTOMATION - Finalizando escenario: Navegar a un iframe - estado: PASSED
+19:38:36.768 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+19:38:41.297 INFO  AUTOMATION - Abriendo la pagina web
+19:38:48.017 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+19:44:38.791 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+19:44:42.676 INFO  AUTOMATION - Abriendo la pagina web
+19:44:50.312 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+20:46:32.108 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+20:46:36.714 INFO  AUTOMATION - Abriendo la pagina web
+20:46:44.196 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+20:59:50.243 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+20:59:52.949 INFO  AUTOMATION - Abriendo la pagina web
+20:59:59.664 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+21:01:20.797 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+21:01:23.856 INFO  AUTOMATION - Abriendo la pagina web
+21:01:31.365 INFO  steps.Automatizacion5 - se abrieron las puertas para ingresar a la ropa de chicas!!!
+21:01:31.371 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: PASSED
+21:02:02.913 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+21:02:06.148 INFO  AUTOMATION - Abriendo la pagina web
+21:02:16.602 INFO  steps.Automatizacion5 - se abrieron las puertas para ingresar a la ropa de chicas!!!
+21:02:16.620 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: PASSED
+19:33:41.490 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+19:33:47.551 INFO  AUTOMATION - Abriendo la pagina web
+19:33:56.298 INFO  steps.Automatizacion5 - se abrieron las puertas para ingresar a la ropa de chicas!!!
+19:33:56.456 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+19:46:54.227 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+19:46:58.168 INFO  AUTOMATION - Abriendo la pagina web
+19:47:06.734 INFO  steps.Automatizacion5 - se abrieron las puertas para ingresar a la ropa de chicas!!!
+19:47:16.965 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: FAILED
+20:35:09.392 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+20:35:14.642 INFO  AUTOMATION - Abriendo la pagina web
+20:35:23.113 INFO  steps.Automatizacion5 - se abrieron las puertas para ingresar a la ropa de chicas!!!
+20:35:25.122 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: PASSED
+20:49:52.444 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+20:49:55.138 INFO  AUTOMATION - Abriendo la pagina web
+20:50:03.542 INFO  steps.Automatizacion5 - se abrieron las puertas para ingresar a la ropa de chicas!!!
+20:50:05.558 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: PASSED
