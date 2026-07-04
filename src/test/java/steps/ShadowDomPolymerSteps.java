@@ -9,8 +9,8 @@ import org.apache.logging.log4j.Logger;
 import org.junit.jupiter.api.Assertions;
 import utilities.Logs;
 
-public class Automatizacion5 {
-    private static final Logger log = LogManager.getLogger(Automatizacion5.class);
+public class ShadowDomPolymerSteps {
+    private static final Logger log = LogManager.getLogger(ShadowDomPolymerSteps.class);
     Pages.PageShadowDom PageShadow = new Pages.PageShadowDom(Hooks.driver);
 
     @Given("visitar en chrome una tienda online que tenga ShadowDOM {string}")

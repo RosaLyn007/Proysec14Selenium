@@ -7,7 +7,7 @@ import io.cucumber.java.en.When;
 import org.junit.jupiter.api.Assertions;
 import utilities.Logs;
 
-public class Automatizacion1 {
+public class SaucedemoUrlSteps {
    /* @Given("")  se crea vacio para que el feature lo reconozca
     public void prueba(){} */
 

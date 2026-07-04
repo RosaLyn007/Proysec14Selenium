@@ -3,12 +3,10 @@ Feature: Visitar Web
   Background:
     Given visitar en chrome la pagina web
 
-
   @smoke
   Scenario: Verificar la url
     When Obtengo la url
     Then verifico que la url a ingresar sea "https://www.saucedemo.com/"
-
 
   @smoke
   Scenario: Verificar la url fallida

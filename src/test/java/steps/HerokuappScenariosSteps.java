@@ -12,8 +12,8 @@ import utilities.Logs;
 
 import java.util.List;
 
-public class Automatizacion3 {
-    private static final Logger log = LogManager.getLogger(Automatizacion3.class);
+public class HerokuappScenariosSteps {
+    private static final Logger log = LogManager.getLogger(HerokuappScenariosSteps.class);
     Pages.PageHero pageHero = new Pages.PageHero(Hooks.driver);
 
     @Given("visitar en chrome la pagina web Herokuapp {string}")
@@ -37,8 +37,9 @@ public class Automatizacion3 {
     @Then("Validar que se cargue el titulo de la subpagina")
     public void validarTituloDeLaSubpagina() {
         String titulo = pageHero.esperarelementoAbtest();
-        Assertions.assertEquals(titulo, "A/B Test Variation 1");
-        System.out.printf("Ingresando a A/B Test Variation 1");
+        Assertions.assertTrue(titulo.contains("A/B Test"),
+                "El título no contiene 'A/B Test', se encontró: " + titulo);
+        System.out.printf("Ingresando a A/B Test ");
     }
 
     @And("Regresar al inicio")

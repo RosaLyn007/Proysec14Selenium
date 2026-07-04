@@ -10,8 +10,8 @@ import org.apache.logging.log4j.Logger;
 import org.junit.jupiter.api.Assertions;
 import utilities.Logs;
 
-public class Automatizacion4 {
-    private static final Logger log = LogManager.getLogger(Automatizacion4.class);
+public class TutorialsPointScenariosSteps {
+    private static final Logger log = LogManager.getLogger(TutorialsPointScenariosSteps.class);
     Pages.PageTutorialPoint pageTutorials = new Pages.PageTutorialPoint(Hooks.driver);
 
     @Given("visitar en chrome la pagina web tutorialspoint {string}")

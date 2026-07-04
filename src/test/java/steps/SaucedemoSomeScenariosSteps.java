@@ -12,10 +12,10 @@ import utilities.Logs;
 
 import java.util.List;
 
-public class Automatizacion2 {
+public class SaucedemoSomeScenariosSteps {
 
-    private static final Logger log = LogManager.getLogger(Automatizacion2.class);
-    pages.LoginPage loginPage = new pages.LoginPage(Hooks.driver);
+    private static final Logger log = LogManager.getLogger(SaucedemoSomeScenariosSteps.class);
+    pages.LoginPageSaucedemo loginPage = new pages.LoginPageSaucedemo(Hooks.driver);
 
     @Given("visitar la pagina {string}")
     public void visitarLaPagina(String url) {

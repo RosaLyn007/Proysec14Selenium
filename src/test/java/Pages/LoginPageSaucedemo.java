@@ -16,11 +16,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
-public class LoginPage {
+public class LoginPageSaucedemo {
 
     private WebDriver driver;
 
-    public LoginPage(WebDriver driver) {
+    public LoginPageSaucedemo(WebDriver driver) {
         this.driver = driver;
     }
 
