@@ -69,7 +69,7 @@ public class PageShadowDom {
 // espera para que carguen los elementos dinamicos
             WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
-            // Le decimos al wait que busque el shadow3 ESPECÍFICAMENTE dentro de la llaveDos 'Lambda'
+            // Le decimos al wait que busque el shadow3 ESPECiFICAMENTE dentro de la llaveDos 'Lambda'
             //Espera Lambda usando un condicional explícito
             wait.until(d -> {
                 WebElement el = llaveDos.findElement(shadow3);

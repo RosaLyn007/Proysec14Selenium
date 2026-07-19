@@ -1,1 +1,2 @@
-./mvnw clean test -Dgroups="regression"
+./mvnw clean test -Dcucumber.filter.tags="@Regression"
+start target/cucumber-report.html

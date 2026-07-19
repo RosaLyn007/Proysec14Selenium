@@ -38,7 +38,7 @@ public class SaucedemoSomeScenariosSteps {
     public void visualizarInicio() {
         Assertions.assertTrue(
                 Hooks.driver.getCurrentUrl().contains("inventory"),
-                "No ingresó correctamente"
+                "No ingreso correctamente"
         );
 
     }
@@ -153,7 +153,7 @@ public class SaucedemoSomeScenariosSteps {
     }
 
     @And("Eliminar la cookie de sesión en ejecicion")
-    public void eliminarLaCookieDeSesiónEnEjecicion() {
+    public void eliminarLaCookieEnEjecicion() {
         loginPage.cookieEliminada();
         log.info("Eliminacion cookie con exito");
 

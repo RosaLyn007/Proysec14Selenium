@@ -320,7 +320,7 @@ public class PageHero {
         driver.findElement(botonEnable).click();
         System.out.println("Se hizo clic en Enable, esperando a que se habilite...");
 
-        // ESPERA CRÍTICA: Esperamos a que el textbox sea interactuable/clicable
+        // ESPERA CRiTICA: Esperamos a que el textbox sea interactuable/clicable
         wait.until(ExpectedConditions.elementToBeClickable(textBox));
 
         //Ahora que está libre, escribimos el texto seguro

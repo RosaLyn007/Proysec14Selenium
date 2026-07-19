@@ -34,7 +34,7 @@ public class TutorialsPointScenariosSteps {
     }
 
     @Then("Validar que se genere una nueva pestaña en el navegador")
-    public void validarNuevaPestañaEnElNavegador() {
+    public void validarNuevaPestanaEnElNavegador() {
         pageTutorials.nuevaPestanaVentana();
     }
 

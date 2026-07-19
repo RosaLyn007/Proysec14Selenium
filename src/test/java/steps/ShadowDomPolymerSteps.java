@@ -29,9 +29,9 @@ public class ShadowDomPolymerSteps {
 
 
     @When("Seleccionar la sección Ladies Outerwear")
-    public void seleccionarLaSecciónLadiesOuterwear() {
+    public void seleccionarLadiesOuterwear() {
         PageShadow.seleccionarProductosParaMujer();
-        log.info("se abrieron las puertas para ingresar a la ropa de chicas!!!");
+        log.info("se abrieron las puertas para ingresar a la ropa de chicas");
     }
 
     @Then("Validar que se listen los productos para mujer")

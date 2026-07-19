@@ -2774,3 +2774,179 @@
 20:06:17.469 INFO  AUTOMATION - Abriendo la pagina web
 20:06:28.021 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: PASSED
 20:06:28.595 DEBUG AUTOMATION - afterall
+20:09:03.427 DEBUG AUTOMATION - before all
+20:09:03.667 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+20:09:06.361 DEBUG AUTOMATION - Borrando cookies
+20:09:06.378 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+20:09:06.393 INFO  AUTOMATION - Abriendo la pagina web
+20:09:16.750 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: PASSED
+20:09:17.075 DEBUG AUTOMATION - afterall
+20:09:29.648 DEBUG AUTOMATION - before all
+20:09:29.911 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaÃ±a
+20:09:33.125 DEBUG AUTOMATION - Borrando cookies
+20:09:33.144 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+20:09:33.158 INFO  AUTOMATION - Abriendo la pagina web
+20:09:39.077 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaÃ±a - estado: PASSED
+20:09:39.502 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva ventana
+20:09:40.777 DEBUG AUTOMATION - Borrando cookies
+20:09:40.795 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+20:09:40.797 INFO  AUTOMATION - Abriendo la pagina web
+20:09:44.980 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva ventana - estado: PASSED
+20:09:45.377 INFO  AUTOMATION - Inicializando escenario: Navegar a un iframe
+20:09:46.740 DEBUG AUTOMATION - Borrando cookies
+20:09:46.764 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+20:09:46.765 INFO  AUTOMATION - Abriendo la pagina web
+20:09:51.211 INFO  AUTOMATION - Finalizando escenario: Navegar a un iframe - estado: PASSED
+20:09:51.615 INFO  AUTOMATION - Inicializando escenario: Cargar un archivo a la pagina web
+20:09:52.962 DEBUG AUTOMATION - Borrando cookies
+20:09:52.982 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+20:09:52.987 INFO  AUTOMATION - Abriendo la pagina web
+20:09:56.566 INFO  AUTOMATION - Abriendo la pagina web
+20:10:00.168 INFO  AUTOMATION - Finalizando escenario: Cargar un archivo a la pagina web - estado: PASSED
+20:10:00.497 DEBUG AUTOMATION - afterall
+18:34:39.262 DEBUG AUTOMATION - before all
+18:34:39.438 DEBUG AUTOMATION - afterall
+18:34:39.485 DEBUG AUTOMATION - before all
+18:34:39.542 DEBUG AUTOMATION - afterall
+18:41:56.610 DEBUG AUTOMATION - before all
+18:41:56.862 INFO  AUTOMATION - Inicializando escenario: A B testing
+18:42:13.478 DEBUG AUTOMATION - Borrando cookies
+18:42:13.550 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:13.556 INFO  AUTOMATION - Abriendo la pagina web
+18:42:16.194 INFO  AUTOMATION - Finalizando escenario: A B testing - estado: PASSED
+18:42:16.543 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:42:18.205 DEBUG AUTOMATION - Borrando cookies
+18:42:18.236 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:19.707 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+18:42:19.987 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:42:21.687 DEBUG AUTOMATION - Borrando cookies
+18:42:21.730 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:23.027 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+18:42:23.327 INFO  AUTOMATION - Inicializando escenario: Validar redes sociales
+18:42:24.711 DEBUG AUTOMATION - Borrando cookies
+18:42:24.736 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:26.138 INFO  AUTOMATION - Finalizando escenario: Validar redes sociales - estado: PASSED
+18:42:26.474 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:42:27.812 DEBUG AUTOMATION - Borrando cookies
+18:42:27.832 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:29.119 INFO  AUTOMATION - validando href about
+18:42:29.122 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: PASSED
+18:42:29.445 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+18:42:30.946 DEBUG AUTOMATION - Borrando cookies
+18:42:30.966 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:34.899 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: PASSED
+18:42:35.265 INFO  AUTOMATION - Inicializando escenario: Validar persistencia de sesión mediante cookies
+18:42:36.715 DEBUG AUTOMATION - Borrando cookies
+18:42:36.721 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:37.851 INFO  AUTOMATION - Finalizando escenario: Validar persistencia de sesión mediante cookies - estado: UNDEFINED
+18:42:38.187 INFO  AUTOMATION - Inicializando escenario: Inyectar cookie para bypass de autenticación
+18:42:39.487 DEBUG AUTOMATION - Borrando cookies
+18:42:39.517 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:40.046 INFO  AUTOMATION - Finalizando escenario: Inyectar cookie para bypass de autenticación - estado: UNDEFINED
+18:42:40.335 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+18:42:41.740 DEBUG AUTOMATION - Borrando cookies
+18:42:41.752 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:41.754 INFO  AUTOMATION - Abriendo la pagina web
+18:42:45.295 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+18:42:45.295 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+18:42:45.566 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+18:42:47.030 DEBUG AUTOMATION - Borrando cookies
+18:42:47.044 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:47.044 INFO  AUTOMATION - Abriendo la pagina web
+18:42:50.523 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+18:42:50.539 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+18:42:50.970 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+18:42:52.966 DEBUG AUTOMATION - Borrando cookies
+18:42:52.971 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:42:52.971 INFO  AUTOMATION - Abriendo la pagina web
+18:42:56.797 INFO  AUTOMATION - Abriendo la pagina web 1
+18:42:57.887 INFO  AUTOMATION - Abriendo la pagina web 2
+18:43:04.998 INFO  AUTOMATION - URLs obtenidas
+18:43:04.998 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: PASSED
+18:43:05.651 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+18:43:07.587 DEBUG AUTOMATION - Borrando cookies
+18:43:07.616 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:07.622 INFO  AUTOMATION - Abriendo la pagina web
+18:43:11.741 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: UNDEFINED
+18:43:12.086 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+18:43:13.365 DEBUG AUTOMATION - Borrando cookies
+18:43:13.376 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:13.376 INFO  AUTOMATION - Abriendo la pagina web
+18:43:18.592 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: UNDEFINED
+18:43:18.861 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva ventana
+18:43:20.167 DEBUG AUTOMATION - Borrando cookies
+18:43:20.177 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:20.177 INFO  AUTOMATION - Abriendo la pagina web
+18:43:24.814 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva ventana - estado: PASSED
+18:43:25.120 DEBUG AUTOMATION - afterall
+18:43:25.167 DEBUG AUTOMATION - before all
+18:43:25.198 INFO  AUTOMATION - Inicializando escenario: A B testing
+18:43:26.509 DEBUG AUTOMATION - Borrando cookies
+18:43:26.516 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:26.516 INFO  AUTOMATION - Abriendo la pagina web
+18:43:28.576 INFO  AUTOMATION - Finalizando escenario: A B testing - estado: PASSED
+18:43:28.830 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:43:30.135 DEBUG AUTOMATION - Borrando cookies
+18:43:30.158 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:31.231 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+18:43:31.540 INFO  AUTOMATION - Inicializando escenario: Login válido
+18:43:32.832 DEBUG AUTOMATION - Borrando cookies
+18:43:32.851 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:33.878 INFO  AUTOMATION - Finalizando escenario: Login válido - estado: PASSED
+18:43:34.169 INFO  AUTOMATION - Inicializando escenario: Validar redes sociales
+18:43:35.499 DEBUG AUTOMATION - Borrando cookies
+18:43:35.515 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:36.680 INFO  AUTOMATION - Finalizando escenario: Validar redes sociales - estado: PASSED
+18:43:36.970 INFO  AUTOMATION - Inicializando escenario: Seleccion menu about
+18:43:39.460 DEBUG AUTOMATION - Borrando cookies
+18:43:39.485 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:41.812 INFO  AUTOMATION - validando href about
+18:43:41.812 INFO  AUTOMATION - Finalizando escenario: Seleccion menu about - estado: PASSED
+18:43:42.092 INFO  AUTOMATION - Inicializando escenario: Seleccion menu logaout
+18:43:43.374 DEBUG AUTOMATION - Borrando cookies
+18:43:43.398 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:47.370 INFO  AUTOMATION - Finalizando escenario: Seleccion menu logaout - estado: PASSED
+18:43:47.620 INFO  AUTOMATION - Inicializando escenario: Validar persistencia de sesión mediante cookies
+18:43:48.808 DEBUG AUTOMATION - Borrando cookies
+18:43:48.850 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:49.943 INFO  AUTOMATION - Finalizando escenario: Validar persistencia de sesión mediante cookies - estado: UNDEFINED
+18:43:50.228 INFO  AUTOMATION - Inicializando escenario: Inyectar cookie para bypass de autenticación
+18:43:51.489 DEBUG AUTOMATION - Borrando cookies
+18:43:51.511 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:51.939 INFO  AUTOMATION - Finalizando escenario: Inyectar cookie para bypass de autenticación - estado: UNDEFINED
+18:43:53.291 INFO  AUTOMATION - Inicializando escenario: Verificar la url
+18:43:54.556 DEBUG AUTOMATION - Borrando cookies
+18:43:54.577 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:54.578 INFO  AUTOMATION - Abriendo la pagina web
+18:43:58.166 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+18:43:58.166 INFO  AUTOMATION - Finalizando escenario: Verificar la url - estado: PASSED
+18:43:58.470 INFO  AUTOMATION - Inicializando escenario: Verificar la url fallida
+18:43:59.788 DEBUG AUTOMATION - Borrando cookies
+18:43:59.803 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:43:59.803 INFO  AUTOMATION - Abriendo la pagina web
+18:44:03.284 INFO  AUTOMATION - URL obtenida: https://www.saucedemo.com/
+18:44:03.284 INFO  AUTOMATION - Finalizando escenario: Verificar la url fallida - estado: FAILED
+18:44:03.651 INFO  AUTOMATION - Inicializando escenario: Verificar multiples urls
+18:44:04.871 DEBUG AUTOMATION - Borrando cookies
+18:44:04.882 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:44:04.886 INFO  AUTOMATION - Abriendo la pagina web
+18:44:08.008 INFO  AUTOMATION - Abriendo la pagina web 1
+18:44:09.378 INFO  AUTOMATION - Abriendo la pagina web 2
+18:44:15.769 INFO  AUTOMATION - URLs obtenidas
+18:44:15.769 INFO  AUTOMATION - Finalizando escenario: Verificar multiples urls - estado: PASSED
+18:44:16.087 INFO  AUTOMATION - Inicializando escenario: Consultar productos para mujer
+18:44:17.769 DEBUG AUTOMATION - Borrando cookies
+18:44:17.788 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:44:17.788 INFO  AUTOMATION - Abriendo la pagina web
+18:44:21.852 INFO  AUTOMATION - Finalizando escenario: Consultar productos para mujer - estado: UNDEFINED
+18:44:22.139 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+18:44:23.552 DEBUG AUTOMATION - Borrando cookies
+18:44:23.739 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:44:23.739 INFO  AUTOMATION - Abriendo la pagina web
+18:44:28.096 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: UNDEFINED
+18:44:28.380 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva ventana
+18:44:29.467 DEBUG AUTOMATION - Borrando cookies
+18:44:29.482 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+18:44:29.482 INFO  AUTOMATION - Abriendo la pagina web
+18:44:34.052 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva ventana - estado: PASSED
+18:44:34.349 DEBUG AUTOMATION - afterall

@@ -50,7 +50,7 @@ public class PageTutorialPoint {
         ventanaOriginal = driver.getWindowHandle();
         System.out.println("ID de la ventana original: " + ventanaOriginal);
 
-        // EL SALTO MÁGICO: Obtenemos la lista de TODAS las pestañas abiertas (plural)
+        // EL SALTO MaGICO: Obtenemos la lista de TODAS las pestañas abiertas (plural)
         // Usamos un bucle 'for' para recorrerlas
         for (String ventanaActual : driver.getWindowHandles()) {
             // Si el ID de la ventana que está revisando NO es el de la original...
