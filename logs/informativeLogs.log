@@ -1552,3 +1552,56 @@
 18:44:29.482 INFO  AUTOMATION - Abriendo la pagina web
 18:44:34.051 INFO  steps.TutorialsPointScenariosSteps - finalizado el Scenario
 18:44:34.052 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva ventana - estado: PASSED
+20:09:24.229 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+20:09:51.575 INFO  AUTOMATION - Abriendo la pagina web
+20:09:55.810 INFO  AUTOMATION - Abriendo la pagina web
+20:09:56.608 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:01:32.342 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:01:59.369 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:02:00.813 INFO  AUTOMATION - Abriendo la pagina web
+16:02:01.393 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:08:28.624 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+16:08:34.629 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:08:42.810 INFO  steps.TutorialsPointScenariosSteps - finalizado el Scenario
+16:08:42.817 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: PASSED
+16:08:56.139 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva ventana
+16:09:01.087 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:09:08.911 INFO  steps.TutorialsPointScenariosSteps - finalizado el Scenario
+16:09:08.923 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva ventana - estado: PASSED
+16:09:20.693 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+16:09:24.588 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:09:26.861 INFO  steps.TutorialsPointScenariosSteps - finalizado el Scenario
+16:09:26.878 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: PASSED
+16:24:41.443 INFO  AUTOMATION - Inicializando escenario: Navegar a un iframe
+16:24:46.819 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:24:49.660 INFO  AUTOMATION - Finalizando escenario: Navegar a un iframe - estado: PASSED
+16:24:59.653 INFO  AUTOMATION - Inicializando escenario: Cargar un archivo a la pagina web
+16:25:03.802 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/upload-download.php
+16:25:05.454 INFO  AUTOMATION - Finalizando escenario: Cargar un archivo a la pagina web - estado: PASSED
+16:25:15.423 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:25:18.872 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:25:21.604 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:31:44.233 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:31:48.238 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:31:51.941 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:32:03.992 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:32:07.478 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:32:10.244 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:34:20.375 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:34:23.531 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:34:27.298 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:36:18.519 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:36:22.637 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:36:24.801 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:38:47.873 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:38:50.893 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:38:52.614 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:40:27.077 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:40:30.725 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:40:32.662 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:45:45.122 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:45:48.330 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:45:50.346 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: PASSED
+16:47:22.661 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:47:25.821 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:47:27.210 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: PASSED

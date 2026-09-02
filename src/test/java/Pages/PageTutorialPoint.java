@@ -2,6 +2,7 @@ package Pages;
 
 import org.junit.jupiter.api.Assertions;
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -29,6 +30,8 @@ public class PageTutorialPoint {
 
     private By uploadFile = By.id("uploadFile");
 
+    private By datePicker1 = By.cssSelector("#datetimepicker1");
+    private By datePicker2 = By.cssSelector("#datetimepicker2");
 
     //Metodos
 
@@ -139,6 +142,41 @@ public class PageTutorialPoint {
                 "El archivo no aparece cargado en el input!");
 
         System.out.println("¡Validación Exitosa! El navegador confirma que el archivo está seleccionado.");
+    }
+
+    public void seleccionarDataPicker(String fechaA, String fechaB) {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+
+        // Primer DatePicker
+        WebElement fechaUno = wait.until(ExpectedConditions.presenceOfElementLocated(datePicker1));
+        js.executeScript("arguments[0].value = arguments[1];", fechaUno, fechaA);
+
+        // Segundo DatePicker
+        WebElement fechaDos = wait.until(ExpectedConditions.presenceOfElementLocated(datePicker2));
+        js.executeScript("arguments[0].value = arguments[1];", fechaDos, fechaB);
+
+
+        /*WebElement fechaUno = wait.until(ExpectedConditions.elementToBeClickable(datePicker1));
+        fechaUno.click();
+        fechaUno.sendKeys(fechaA + Keys.ENTER);
+
+        WebElement fechaDos = wait.until(ExpectedConditions.elementToBeClickable(datePicker2));
+        fechaDos.click();
+
+        fechaDos.sendKeys(fechaB + Keys.ENTER); */
+
+
+    }
+
+    public String ObtenerValorFechaUno() {
+        return driver.findElement(datePicker1).getAttribute("value");
+
+    }
+
+    public String ObtenerValorFechaDos() {
+        return driver.findElement(datePicker2).getAttribute("value");
+
     }
 }
 

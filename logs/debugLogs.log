@@ -2950,3 +2950,117 @@
 18:44:29.482 INFO  AUTOMATION - Abriendo la pagina web
 18:44:34.052 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva ventana - estado: PASSED
 18:44:34.349 DEBUG AUTOMATION - afterall
+20:09:23.975 DEBUG AUTOMATION - before all
+20:09:24.229 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+20:09:51.519 DEBUG AUTOMATION - Borrando cookies
+20:09:51.562 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+20:09:51.575 INFO  AUTOMATION - Abriendo la pagina web
+20:09:55.810 INFO  AUTOMATION - Abriendo la pagina web
+20:09:56.608 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+20:10:00.525 DEBUG AUTOMATION - afterall
+16:01:31.998 DEBUG AUTOMATION - before all
+16:01:32.342 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:01:59.306 DEBUG AUTOMATION - Borrando cookies
+16:01:59.355 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:01:59.369 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:02:00.813 INFO  AUTOMATION - Abriendo la pagina web
+16:02:01.393 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:02:02.154 DEBUG AUTOMATION - afterall
+16:08:28.306 DEBUG AUTOMATION - before all
+16:08:28.624 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+16:08:34.557 DEBUG AUTOMATION - Borrando cookies
+16:08:34.595 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:08:34.629 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:08:42.817 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: PASSED
+16:08:44.308 DEBUG AUTOMATION - afterall
+16:08:55.790 DEBUG AUTOMATION - before all
+16:08:56.139 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva ventana
+16:09:01.040 DEBUG AUTOMATION - Borrando cookies
+16:09:01.073 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:09:01.087 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:09:08.923 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva ventana - estado: PASSED
+16:09:10.584 DEBUG AUTOMATION - afterall
+16:09:20.385 DEBUG AUTOMATION - before all
+16:09:20.693 INFO  AUTOMATION - Inicializando escenario: Navegar en una Nueva pestaña
+16:09:24.521 DEBUG AUTOMATION - Borrando cookies
+16:09:24.559 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:09:24.588 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:09:26.878 INFO  AUTOMATION - Finalizando escenario: Navegar en una Nueva pestaña - estado: PASSED
+16:09:27.555 DEBUG AUTOMATION - afterall
+16:24:41.132 DEBUG AUTOMATION - before all
+16:24:41.443 INFO  AUTOMATION - Inicializando escenario: Navegar a un iframe
+16:24:46.494 DEBUG AUTOMATION - Borrando cookies
+16:24:46.805 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:24:46.819 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/browser-windows.php
+16:24:49.660 INFO  AUTOMATION - Finalizando escenario: Navegar a un iframe - estado: PASSED
+16:24:50.282 DEBUG AUTOMATION - afterall
+16:24:59.304 DEBUG AUTOMATION - before all
+16:24:59.653 INFO  AUTOMATION - Inicializando escenario: Cargar un archivo a la pagina web
+16:25:03.654 DEBUG AUTOMATION - Borrando cookies
+16:25:03.785 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:25:03.802 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/upload-download.php
+16:25:05.454 INFO  AUTOMATION - Finalizando escenario: Cargar un archivo a la pagina web - estado: PASSED
+16:25:06.138 DEBUG AUTOMATION - afterall
+16:25:15.113 DEBUG AUTOMATION - before all
+16:25:15.423 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:25:18.833 DEBUG AUTOMATION - Borrando cookies
+16:25:18.856 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:25:18.872 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:25:21.604 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:25:22.606 DEBUG AUTOMATION - afterall
+16:31:43.967 DEBUG AUTOMATION - before all
+16:31:44.233 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:31:48.193 DEBUG AUTOMATION - Borrando cookies
+16:31:48.224 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:31:48.238 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:31:51.941 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:31:53.066 DEBUG AUTOMATION - afterall
+16:32:03.752 DEBUG AUTOMATION - before all
+16:32:03.992 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:32:07.426 DEBUG AUTOMATION - Borrando cookies
+16:32:07.464 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:32:07.478 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:32:10.244 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:32:10.755 DEBUG AUTOMATION - afterall
+16:34:20.103 DEBUG AUTOMATION - before all
+16:34:20.375 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:34:23.483 DEBUG AUTOMATION - Borrando cookies
+16:34:23.513 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:34:23.531 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:34:27.298 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:34:27.892 DEBUG AUTOMATION - afterall
+16:36:18.243 DEBUG AUTOMATION - before all
+16:36:18.519 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:36:22.599 DEBUG AUTOMATION - Borrando cookies
+16:36:22.617 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:36:22.637 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:36:24.801 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:36:25.464 DEBUG AUTOMATION - afterall
+16:38:47.624 DEBUG AUTOMATION - before all
+16:38:47.873 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:38:50.862 DEBUG AUTOMATION - Borrando cookies
+16:38:50.879 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:38:50.893 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:38:52.614 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:38:53.213 DEBUG AUTOMATION - afterall
+16:40:26.639 DEBUG AUTOMATION - before all
+16:40:27.077 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:40:30.696 DEBUG AUTOMATION - Borrando cookies
+16:40:30.716 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:40:30.725 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:40:32.662 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: FAILED
+16:40:33.451 DEBUG AUTOMATION - afterall
+16:45:44.894 DEBUG AUTOMATION - before all
+16:45:45.122 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:45:48.299 DEBUG AUTOMATION - Borrando cookies
+16:45:48.315 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:45:48.330 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:45:50.346 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: PASSED
+16:45:50.835 DEBUG AUTOMATION - afterall
+16:47:22.409 DEBUG AUTOMATION - before all
+16:47:22.661 INFO  AUTOMATION - Inicializando escenario: Ingresar a Date Picker
+16:47:25.782 DEBUG AUTOMATION - Borrando cookies
+16:47:25.807 DEBUG AUTOMATION - Asignando driver al WebDriverProvider
+16:47:25.821 INFO  AUTOMATION - Abriendo la pagina web: https://www.tutorialspoint.com/selenium/practice/date-picker.php
+16:47:27.210 INFO  AUTOMATION - Finalizando escenario: Ingresar a Date Picker - estado: PASSED
+16:47:27.691 DEBUG AUTOMATION - afterall

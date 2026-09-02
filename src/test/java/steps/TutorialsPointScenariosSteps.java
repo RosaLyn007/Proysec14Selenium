@@ -8,7 +8,11 @@ import io.cucumber.java.en.When;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.junit.jupiter.api.Assertions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import utilities.Logs;
+
+import java.time.Duration;
 
 public class TutorialsPointScenariosSteps {
     private static final Logger log = LogManager.getLogger(TutorialsPointScenariosSteps.class);
@@ -16,16 +20,17 @@ public class TutorialsPointScenariosSteps {
 
     @Given("visitar en chrome la pagina web tutorialspoint {string}")
     public void visitarLaPaginaWebTutorialspoint(String url) {
-        Logs.info("Abriendo la pagina web");
+
+        Logs.info("Abriendo la pagina web: " + url);
         Hooks.driver.get(url);
         System.out.printf(url);
-        Assertions.assertTrue(url.contains("tutorialspoint.com/selenium/practice/browser-windows.php"),
-                "La URL no es la correcta");
-        try {
-            Thread.sleep(3000); // solo para ver la página 👀
-        } catch (InterruptedException e) {
-            e.printStackTrace();
-        }
+        // Espera explícita: espera dinámicamente a que la URL cargada contenga el parámetro que enviaste
+        WebDriverWait wait = new WebDriverWait(Hooks.driver, Duration.ofSeconds(10));
+        boolean urlCorrecta = wait.until(ExpectedConditions.urlContains(url));
+
+        // Aserción dinámica sobre la variable 'url'
+        Assertions.assertTrue(urlCorrecta,
+                "La URL no es la correcta. Esperada: " + url + " | Actual en navegador: " + Hooks.driver.getCurrentUrl());
     }
 
     @When("Seleccionar  {string}")
@@ -65,7 +70,7 @@ public class TutorialsPointScenariosSteps {
     }
 
 
-    @And("subir un archivo a la pagina")
+    @When("subir un archivo a la pagina")
     public void subirUnArchivoALaPagina() {
         pageTutorials.subirArchivoRutaRelativa();
 
@@ -76,18 +81,22 @@ public class TutorialsPointScenariosSteps {
         pageTutorials.validarNombreArchivoEnPantalla();
     }
 
-    @When("Ir a la url {string}")
-    public void irALaUrl(String url) { // practica de ir a la url directo sin seleccionar elementos
 
-        Logs.info("Abriendo la pagina web");
-        Hooks.driver.get(url);
-        System.out.printf(url);
-        Assertions.assertTrue(url.contains("practice/upload-download.php"),
-                "La URL no es la correcta");
-        try {
-            Thread.sleep(3000); // solo para ver la página 👀
-        } catch (InterruptedException e) {
-            e.printStackTrace();
-        }
+    @When("Seleccionar fechas y horas validas en los date Picker {string} y {string}")
+    public void seleccionarFechasYHoras(String fechaUno, String fechaDos) {
+        pageTutorials.seleccionarDataPicker(fechaUno, fechaDos);
+        // En JUnit 5: assertEquals(expected, actual, message)
+        Assertions.assertEquals(
+                fechaUno,
+                pageTutorials.ObtenerValorFechaUno(),
+                "El primer DatePicker no coincide con la fecha ingresada"
+        );
+
+        Assertions.assertEquals(
+                fechaDos,
+                pageTutorials.ObtenerValorFechaDos(),
+                "El segundo DatePicker no coincide con la fecha ingresada"
+        );
+
     }
 }
